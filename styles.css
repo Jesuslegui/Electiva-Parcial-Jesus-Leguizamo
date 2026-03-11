@@ -45,7 +45,6 @@ header {
     background: linear-gradient(135deg, #3b82f6 0%, #1e40af 100%);
     padding: 15px 0;
     position: sticky;
-    top: 0;
     z-index: 100;
     box-shadow: 0 2px 4px rgba(0,0,0,0.1);
 }
